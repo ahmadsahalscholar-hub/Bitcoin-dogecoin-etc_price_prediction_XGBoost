@@ -1,9 +1,7 @@
 # 📈 Cryptocurrency Price Prediction with XGBoost
 
-![Python](https://shields.io)
-![XGBoost](https://shields.io)
-![Jupyter](https://shields.io)
-![Status](https://shields.io)
+**🐍 Python 3.8+** &nbsp;|&nbsp; **⚡ XGBoost Regressor** &nbsp;|&nbsp; **📓 Jupyter Notebook** &nbsp;|&nbsp; **✅ Status: Completed**
+
 
 An end-to-end machine learning project that analyzes historical market trends and forecasts the prices of major cryptocurrencies—including **Bitcoin (BTC)**, **Dogecoin (DOGE)**, and other digital assets—using **Extreme Gradient Boosting (XGBoost)**.
 
